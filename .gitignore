@@ -1,0 +1,7 @@
+*.log
+*.db
+*.txt
+faiss_db*/
+models/
+venv/
+doc/
